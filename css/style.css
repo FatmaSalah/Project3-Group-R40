@@ -1,0 +1,518 @@
+body{
+  background-image: url(../images/5.JPG) repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+a {
+  text-decoration: none;
+  color: #fff;
+}
+.container1{
+    width: 100%;
+    height: 100vh;
+    padding-top: 65px; /* adjust based on your navbar height */
+} 
+/* First letter colored in dropdown */
+.navbar-nav .dropdown-toggle::first-letter {
+  color: #0d6efd; /* Bootstrap primary or any color */
+  font-weight: bold;
+}
+.navbar-nav .dropdown-item:hover {
+  color: #ffffff; 
+  background-color: #bdbcbc;
+}
+
+/* Hover effect for nav items */
+.navbar-nav .nav-link {
+  position: relative;
+  padding: 8px 12px;
+  transition: all 0.3s ease-in-out;
+}
+
+.navbar-nav .nav-link:hover {
+  border: 1px solid #fff;
+  border-radius: 6px;
+  padding: 8px 18px; /* extra spacing on hover */
+  background-color: rgba(255, 255, 255, 0.1); /* subtle hover bg */
+}
+
+      /* Overlay background */
+      .login-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.6);
+        display: none; /* hidden by default */
+        justify-content: center;
+        align-items: center;
+        z-index: 1050;
+      }
+  
+      /* Form box */
+      .login-box {
+        background: #fff;
+        padding: 30px;
+        border-radius: 12px;
+        width: 100%;
+        max-width: 400px;
+        box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.3);
+        animation: fadeIn 0.5s ease;
+      }
+  
+      /* Smooth fade-in animation */
+      @keyframes fadeIn {
+        from { transform: translateY(-20px); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+      }
+
+      /* Overlay background */
+      .login-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.6);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.5s ease;
+        z-index: 1050;
+      }
+  
+      /* Show overlay when button is hovered */
+      .btn-login:hover + .login-overlay,
+      .login-overlay:hover {
+        opacity: 1;
+        visibility: visible;
+      }
+  
+      /* Form styling */
+      .login-card {
+        background: #fff;
+        padding: 2rem;
+        border-radius: 1rem;
+        max-width: 400px;
+        width: 100%;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        transform: translateY(-20px);
+        transition: transform 0.5s ease;
+      }
+  
+      /* Slide effect */
+      .btn-login:hover + .login-overlay .login-card,
+      .login-overlay:hover .login-card {
+        transform: translateY(0);
+      }
+.carousel-icons {
+  position: fixed;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 1050; /* above carousel but below navbar */
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  border-radius: 8px;
+  bottom: 10%;
+  text-align: center;
+}
+
+.carousel-caption h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.carousel-caption p {
+  display: inline;
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
+
+.carousel-icons a {
+  color: white;
+  font-size: 24px;
+  background: rgba(39, 42, 49, 0.6);
+  color: #fff;
+  padding: 15px;
+  border-radius: 20%;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.carousel-icons a:hover {
+  background: #0d6efd;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .carousel-caption {
+    bottom: 10%;
+    text-align: center;
+  }
+  .carousel-icons {
+    right: 10px;
+    gap: 10px;
+  }
+}
+
+
+                                                             /* END OF SECTION 1 */
+
+
+.container2{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(205, 220, 247);
+}                                                           /* END OF SECTION 2 */
+/*.container3{
+    width: 100%;
+    height: 100vh;
+}
+*/
+.outer-card {
+  position: relative;
+  width: 300px;
+  margin: 50px auto;
+}
+
+.icons-card {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 15px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.icons-card a {
+  font-size: 20px;
+  color: #333;
+  text-align: center;
+  transition: color 0.3s ease;
+}
+
+.icons-card a:hover {
+  color: #0d6efd; /* Bootstrap primary */
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+  .icons-card {
+    flex-direction: row;
+    top: auto;
+    bottom: 0;
+    right: 50%;
+    transform: translateX(50%);
+  }
+}
+                                                            /* END OF SECTION 3 */
+
+.container4{
+    width: 100%;
+    height: 100vh;
+}                                                          /* END OF SECTION 4 */
+.container5{
+  width: 100%;
+  height: 100vh;
+}
+.fixed-image {width: 100%;
+  background: url(../images/s4.jpg) no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed; /* keeps image fixed */
+  min-height: 70vh; /* full height of viewport */
+}
+                                                          /* END OF SECTION 5 */
+
+
+
+.card2 {
+  margin: auto;
+  width: 300px;
+  box-shadow: 1px 1px 2px 1px rgb(100, 97, 97);
+  transition: 0.5s;
+  color: rgb(65, 61, 61);
+  transition: 0.5s;
+  position: relative;
+}
+
+.card2::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0px;
+  height: 0px;
+  z-index: 10px;
+
+  background-color: rgba(92, 156, 209, 0.4);
+
+  opacity: 1;
+}
+
+.card2:hover::after {
+  position: absolute;
+
+  width: 100%;
+  height: 100%;
+  opacity: 0.3;
+  transition: 0.7s;
+}
+.card2::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 0px;
+  height: 0px;
+  z-index: 10px;
+  background-color: rgba(92, 156, 209, 0.4);
+
+  opacity: 1;
+}
+
+.card2:hover::before {
+  position: absolute;
+
+  width: 100%;
+  height: 100%;
+  opacity: 0.3;
+  transition: 0.7s;
+}
+.card2:hover {
+  transform: scale(1.1);
+  box-shadow: 1px 1px 5px 3px rgb(100, 97, 97);
+}
+
+.card2 .card-body button {
+  margin-left: 50%;
+}
+
+.card2 .card-body p {
+  color: #9c9898;
+}
+
+
+                                                          /* END OF SECTION 6 */
+.container7{
+  width: 100%;
+  height: 100vh;
+}
+.fixed-image1 {width: 100%;
+  background: url(../images/s1.jpg) no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed; /* keeps image fixed */
+  min-height: 70vh; /* full height of viewport */
+}
+                                                         /* END OF SECTION 7 */                                                         
+    /* Card styling */
+    .photo-card {
+      position: relative;
+      overflow: hidden;
+      height: 450px; /* fixed height for uniformity */
+      transition: transform 0.5s ease, box-shadow 0.3s ease;
+    }
+
+    /* Scale down slightly on hover */
+    .photo-card:hover {
+      transform: scale(0.95);
+      box-shadow: 0 10px 20px rgba(4, 33, 71, 0.4);
+    }
+
+    .photo-card img.card-img {
+      object-fit: cover;
+      height: 100%;
+      filter: brightness(100%);
+    }
+
+    /* Overlay content */
+    .overlay-content {
+      background: rgba(197, 203, 211, 0.4);
+      transition: background 0.3s ease;
+      padding: 1rem;
+    }
+
+    .photo-card:hover .overlay-content {
+      background: rgba(68, 67, 67, 0.6);
+    }
+
+    /* Align the small image and title to the left */
+    .overlay-content .profile {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
+      margin-left: 1rem;
+    }
+
+    .overlay-content img.rounded-pill {
+      border: 2px solid #fff;
+    }
+
+    .overlay-content h6.card-title {
+      font-weight: 500;
+    }
+
+    /* Responsive spacing */
+    @media (max-width: 576px) {
+      .photo-card {
+        height: 400px;
+      }
+    }
+
+                                                              /* END OF SECTION 8 */
+    /* General Styling */
+    .news-section {
+      background-color: #f8f9fa;
+      overflow: hidden;
+      max-width: 100%;
+    }
+
+    .container10 {
+      max-width: 80%;
+      padding: 2rem;
+    }
+
+    .content-side {
+      padding: 2rem;
+      text-align: start;
+    }
+
+    /* Right Image Shape */
+    .image-sideR, .image-sideR1, .image-sideR2 {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 25% 100%);
+      transition: transform 0.6s ease;
+      min-height: 350px;
+    }
+
+    /* Left Image Shape */
+    .image-sideL, .image-sideL1, .image-sideL2 {
+      clip-path: polygon(0 0, 75% 0, 100% 100%, 0 100%);
+      transition: transform 0.6s ease;
+      min-height: 350px;
+    }
+
+    /* Hover scaling effect */
+    .image-sideR:hover,
+    .image-sideR1:hover,
+    .image-sideR2:hover,
+    .image-sideL:hover,
+    .image-sideL1:hover,
+    .image-sideL2:hover {
+      transform: scale(1.05);
+    }
+
+    /* Smooth rounded edges */
+    .image-sideR, .image-sideR1, .image-sideR2,
+    .image-sideL, .image-sideL1, .image-sideL2 {
+      border-radius: 10px;
+    }
+
+    /* Responsive Fix */
+    @media (max-width: 767px) {
+      .image-sideR,
+      .image-sideR1,
+      .image-sideR2,
+      .image-sideL,
+      .image-sideL1,
+      .image-sideL2 {
+        clip-path: none;
+        border-radius: 10px;
+      }
+    }
+
+/*
+.container10{
+  width: 80%;
+}*/
+.image-sideR {
+  position: relative;
+  background: url('../images/n1.jpg') no-repeat center center/cover;
+  min-height: 300px;
+ /* clip-path: polygon(0% 0, 100% 0%, 100% 100%, 25% 100%);
+  clip-path: polygon(100% 100% ,35% 0, 100% 0, 100% 100%);*/ 
+}
+.image-sideL {
+  position: relative;
+  background: url('../images/n3.jpg') no-repeat center center/cover;
+  min-height: 300px;
+ /* clip-path: polygon( 0% 0%,100% 0%,75% 100%,0% 100%);*/
+}
+.image-sideR1 {
+  position: relative;
+  background: url('../images/n2.jpg') no-repeat center center/cover;
+  min-height: 300px;
+/*  clip-path: polygon(0% 0, 100% 0%, 100% 100%, 25% 100%);
+  clip-path: polygon(100% 100% ,35% 0, 100% 0, 100% 100%);*/ 
+}
+.image-sideL1 {
+  position: relative;
+  background: url('../images/n6.jpg') no-repeat center center/cover;
+  min-height: 300px;
+ /* clip-path: polygon( 0% 0%,100% 0%,75% 100%,0% 100%);*/
+}
+.image-sideR2 {
+  position: relative;
+  background: url('../images/n7.jpg') no-repeat center center/cover;
+  min-height: 300px;
+/*  clip-path: polygon(0% 0, 100% 0%, 100% 100%, 25% 100%);
+  clip-path: polygon(100% 100% ,35% 0, 100% 0, 100% 100%);*/ 
+}
+.image-sideL2 {
+  position: relative;
+  background: url('../images/n4.jpg') no-repeat center center/cover;
+  min-height: 300px;
+ /* clip-path: polygon( 0% 0%,100% 0%,75% 100%,0% 100%);*/
+}
+
+.content-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2rem;
+}
+@media (max-width: 768px) {
+  .image-side {
+    clip-path: none; /* remove clipping for mobile */
+    min-height: 250px;
+  }
+}
+
+
+
+
+.card3 {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.card3:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Make sure images scale smoothly inside */
+.card3 img {
+  transition: transform 0.4s ease;
+}
+
+.card3:hover img {
+  transform: scale(1.08);
+}

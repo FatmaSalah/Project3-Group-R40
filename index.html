@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TRAVEL HUB</title>
+  <link rel="icon" href="images/cc.jpg" type="image/x-icon">
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/all.css">
+</head>
+<body>
+
+<div class="container1">
+
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img src="images/bbbb.png" alt="Logo" width="140" height="40" class="me-2">
+        </a>
+  
+    <!-- Vertical Divider -->
+    <div class="vr bg-light mx-3 d-none d-lg-block"></div>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+  
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <!-- Left -->
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link px-4 " href="#">Home</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle px-4 " href="#" id="pagesDropdown" role="button" data-bs-toggle="dropdown">
+                Menu
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">PORTFOLIO</a></li>
+                <li><a class="dropdown-item" href="#">HOSPITALITY</a></li>
+                <li><a class="dropdown-item" href="#">TRAVEL & TOURISM</a></li>
+                <li><a class="dropdown-item" href="#">AVIATION</a></li>
+                <li><a class="dropdown-item" href="#">TRANSPORTATION</a></li>
+    
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">BOARD OF DIRECTORS</a></li>
+                <li><a class="dropdown-item" href="#">MILESTONES</a></li>
+                <li><a class="dropdown-item" href="#">MERIT</a></li>
+                <li><a class="dropdown-item" href="#">FACTS & FIGURES</a></li>
+                
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link px-4" href="#">About Us</a></li>
+            <li class="nav-item"><a class="nav-link px-4" href="#">Contact Us</a></li>
+
+          </ul>
+  
+          <!-- Right -->
+          <form class="d-flex me-3" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search">
+            <button class="btn btn-outline-primary" type="submit">Search</button>
+          </form>
+
+        <!-- Log In Button -->
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#loginModal">Log In</button>
+      </div>
+    </div>
+  </nav>
+  <!-- Login Modal -->
+  <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        
+        <!-- Header -->
+        <div class="modal-header">
+          <h5 class="modal-title" id="loginModalLabel">Log In</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"aria-label="Close"></button>
+        </div>
+
+        <!-- Body -->
+        <div class="modal-body">
+          <form>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="email" placeholder="Enter your email">
+            </div>
+            <div class="mb-3">
+              <label for="password" class="form-label">Password</label>
+              <input type="password" class="form-control" id="password" placeholder="Enter your password">
+            </div>
+            <div class="form-check mb-3">
+              <input class="form-check-input" type="checkbox" id="rememberMe">
+              <label class="form-check-label" for="rememberMe">Remember Me</label>
+            </div>
+            <div class="col-12 col-sm-12 col-md-12 col-lg-12 w-100"></div>
+            <button type="submit" class="btn btn-primary w-100">Log In</button>
+          </div>
+          </form>
+        </div>
+        
+      </div>
+
+  </div>
+
+<div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+<!-- Indicators -->
+<div class="carousel-indicators">
+<button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
+<button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
+<button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
+<button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="3"></button>
+</div>
+
+<!-- Icons (right side) -->
+<div class="carousel-icons">
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+<a href="#"><i class="fa-brands fa-twitter"></i></a>
+<a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+<!--<li><i class="fab fa-youtube icon"></i></i></li>-->
+</div>
+
+<!-- Slides -->
+<div class="carousel-inner">
+<div class="carousel-item active">
+<img src="images/d3.jpg" class="d-block w-100" alt="slide1">
+<div class="carousel-caption">
+  <h2>AVIATION</h2>
+  <p>AVIATION is</p>
+  <img src="images/plane.png"  height="24" class="d-inline-block w-30" alt="icon1">       
+  <p>Experience the Power of Streamlined Aviation Services</p>
+  <br><br>
+  <a href="#" class="btn btn-primary">MORE</a>
+</div>
+</div>
+<div class="carousel-item">
+<img src="images/d1.jpg" class="d-block w-100" alt="slide2">
+<div class="carousel-caption">
+  <h2>HOSPITALITY</h2>
+  <p>HOSPITALITY is</p>
+  <img src="images/room-service.png"  height="24" class="d-inline-block w-30" alt="icon1">       
+  <p>The Ultimate Destination for Unparalleled Travel and Tourism Solutions in the Region</p>
+  <br><br>
+  <a href="#" class="btn btn-primary">MORE</a>
+</div>
+</div>
+<div class="carousel-item">
+<img src="images/d4.jpg" class="d-block w-100" alt="slide3">
+<div class="carousel-caption">
+  <h2>NILE CRUISES</h2>
+  <p>NILE CRUISES is</p>
+  <img src="images/cruiser.png"  height="24" class="d-inline-block w-30" alt="icon1">       
+  <p> Discover the Majesty of the Largest Fleet of Nile Cruise Ships</p>
+  <br><br>
+  <a href="#" class="btn btn-primary">MORE</a>
+</div>
+</div>
+<div class="carousel-item">
+<img src="images/d2.jpg" class="d-block w-100" alt="slide4">
+<div class="carousel-caption">
+  <h2>TRAVEL & TOURISM</h2>
+  <p>TRAVEL & TOURISM is</p>
+  <img src="images/transport_13770819.png"  height="24" class="d-inline-block w-30" alt="icon1">       
+  <p>Unveiling the Latest Premier Developments</p>
+  <br><br>
+  <a href="#" class="btn btn-primary">MORE</a>
+</div>
+</div>
+</div>
+
+<!-- Controls -->
+<button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+</div>
+
+</div>
+
+                                <!-- END OF SECTION 1 -->
+<div class="container2">
+
+  <!-- Divider -->
+  <hr class="my-5">
+
+
+  <!-- Gradient Section -->
+  <div class=" p-5  text-center text-white" style="height: 370px;background: linear-gradient(to top, #250952, #3193fc);">
+    <h1 class="p-4 mb-3 text-dark">Welcome to Travel Hub</h1>
+    <p class="mb-4">Travel Hub Group International, founded in 1986 , is a privately held corporation with a global presence in the Middle East, Europe, and Asia. We excel in integrating various platforms and industries, including Travel & Tourism, Hospitality, Aviation, Transportation, Real Estate, Engineering & Construction, Security Services, Retail, and Merchandise. 
+
+      Our diverse portfolio boasts an asset value to excess of 250 billion. Trust us to deliver professional excellence across all our ventures.</p>
+    <a href="#" class="btn btn-outline-light">Learn More</a>
+  </div>
+
+  <!-- Divider -->
+  <hr class="my-5">
+</div>
+                                <!-- END OF SECTION 2 -->
+
+
+  <div class="container-fluid mt-5">
+
+  <!-- Header -->
+  <div class="famous text-center fst-italic rounded-2 p-3 mt-5 text-dark bg-primary">
+    <h3><b>INBOUND TRAVEL</b></h3>
+  </div>
+
+  <!-- Accordion Section -->
+  <div class="accordion" id="accordionExample">
+    <!-- Item 1 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingOne">
+        <button class="accordion-button fs-4 collapsed fst-italic" type="button" data-bs-toggle="collapse" 
+                data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+          1- Destination Services
+        </button>
+      </h2>
+      <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          Airport Meet and Greet Service, Visa and Customs Assistance.
+          Activities including Water activities (water skiing, kite surfing, scuba diving, free diving, snorkeling), Desert Safari & adventure, Nature Preserves, Hot air balloons, Spa & Wellness centers.
+        </div>
+      </div>
+    </div>
+
+    <!-- Item 2 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwo">
+        <button class="accordion-button fs-4 collapsed fst-italic" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+          2- Tourist Transportation
+        </button>
+      </h2>
+      <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+        <div class="accordion-body text-capitalize">
+          A fleet of vehicles that prioritizes comfort and safety for both business and leisure travelers. Travco's fleet features modern, comfortable private cars, seat in coach transfers, minibuses, shuttle buses, limousine service and car hire. Drivers are carefully selected to provide door-to-door transfers focusing on safety and punctuality.
+        </div>
+      </div>
+    </div>
+
+    <!-- Item 3 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThree">
+        <button class="accordion-button fs-4 collapsed fst-italic" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+          3- Nile Cruises
+        </button>
+      </h2>
+      <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+        <div class="accordion-body text-capitalize">
+          21+ luxurious Nile Cruise ships built to meet the highest specifications for live-aboard excursions, owned internally by Jaz Steigenberger and Iberotel cruises. Each ship delivers different experiences fitting all needs.
+        </div>
+      </div>
+    </div>
+
+    <!-- Item 4 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingFour">
+        <button class="accordion-button fs-4 collapsed fst-italic" type="button" data-bs-toggle="collapse" 
+                data-bs-target="#collapseFour" aria-expanded="true" aria-controls="collapseFour">
+          4- Hotels
+        </button>
+      </h2>
+      <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          All hotels in Egypt are contracted for all nationalities with the best rates in the market. Travco owns and manages 57 hotels and resorts across all market segments through Jaz, Steigenberger, Iberotel, and Solymar Hotels & Resorts.  
+        </div>
+      </div>
+    </div>
+
+    <!-- Item 5 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingFive">
+        <button class="accordion-button fs-4 collapsed fst-italic" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+          5- Meetings & Events
+        </button>
+      </h2>
+      <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#accordionExample">
+        <div class="accordion-body text-capitalize">
+          Travco Travel also offers an array of services catering particularly to business or event travelers.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Divider -->
+  <hr class="my-5">
+
+</div>
+                                                       <!-- END OF SECTION 3 -->
+  <div class="container4 mb-5">
+
+<div class="container-fluid my-4"><!-- full width -->
+
+  <!-- English -->
+  <div class="text-center text-light bg-primary p-3 rounded shadow-lg mb-2">
+    <h1>Translate From Arabic To English</h1>
+  </div>
+
+  <div class="card bg-dark text-white shadow-lg mb-4 w-100">
+    <div class="card-body">
+      <h3 class="card-title">
+        Write And Translate
+        <a href="#" class="text-warning text-decoration-none">Press Here</a>
+      </h3>
+
+      <div id="copiedMsg" class="ms-5 my-1 p-1 fw-bold text-primary" style="display:none;">Copied</div>
+      <button class="btn btn-outline-light border-2 shadow-lg" onclick="copyText('copyModal','copiedMsg')">Copy</button>
+
+      <textarea class="form-control mt-3" rows="5" placeholder="Write:"></textarea>
+    </div>
+  </div>
+
+  <!-- French -->
+  <div class="text-center text-light bg-primary p-3 rounded shadow-lg mb-2">
+    <h1>Translate From Arabic To French</h1>
+  </div>
+
+  <div class="card bg-dark text-white shadow-lg mb-4 w-100">
+    <div class="card-body">
+      <h3 class="card-title">
+        Write And Translate
+        <a href="#" class="text-warning text-decoration-none">Press Here</a>
+      </h3>
+
+      <div id="copiedMsg1" class="ms-5 my-1 p-1 fw-bold text-primary" style="display:none;">Copied</div>
+      <button class="btn btn-outline-light border-2 shadow-lg" onclick="copyText('copyModal1','copiedMsg1')">Copy</button>
+
+      <textarea class="form-control mt-3" rows="5" placeholder="Write:"></textarea>
+    </div>
+  </div>
+
+  <!-- German -->
+  <div class="text-center text-light bg-primary p-3 rounded shadow-lg mb-2">
+    <h1>Translate From Arabic To German</h1>
+  </div>
+
+  <div class="card bg-dark text-white shadow-lg mb-4 w-100">
+    <div class="card-body">
+      <h3 class="card-title">
+        Write And Translate
+        <a href="#" class="text-warning text-decoration-none">Press Here</a>
+      </h3>
+
+      <div id="copiedMsg2" class="ms-5 my-1 p-1 fw-bold text-primary" style="display:none;">Copied</div>
+      <button class="btn btn-outline-light border-2 shadow-lg" onclick="copyText('copyModal2','copiedMsg2')">Copy</button>
+
+      <textarea class="form-control mt-3" rows="5" placeholder="Write:"></textarea>
+    </div>
+  </div>
+</div>
+  </div>
+<!-- Reusable Modals -->
+<div class="modal fade" id="copyModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-fullscreen-sm-down"><!-- fullscreen on mobile -->
+    <div class="modal-content text-dark">
+      <div class="modal-header">
+        <h5 class="modal-title">Travel Hub Translator</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">Your text has been copied successfully! ✅</div>
+      <div class="modal-footer">
+        <button class="btn btn-warning" data-bs-dismiss="modal">Ok</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="copyModal1" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-fullscreen-sm-down">
+    <div class="modal-content text-dark">
+      <div class="modal-header">
+        <h5 class="modal-title">Travel Hub Translator</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">Your text has been copied successfully! ✅</div>
+      <div class="modal-footer">
+        <button class="btn btn-warning" data-bs-dismiss="modal">Ok</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="copyModal2" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-fullscreen-sm-down">
+    <div class="modal-content text-dark">
+      <div class="modal-header">
+        <h5 class="modal-title">Travel Hub Translator</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">Your text has been copied successfully! ✅</div>
+      <div class="modal-footer">
+        <button class="btn btn-warning" data-bs-dismiss="modal">Ok</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- Divider -->
+  <hr class="my-5 " style="margin-top:100px;">
+                                                   <!-- END OF SECTION 4 -->
+  <div class="container3 mb-5 p-5"> </div>
+  <div class="container3 mb-5 p-5"> </div>
+  <div class="container3 mb-5 p-5"> </div>
+  <div class="container3 mb-5 p-3"> </div>
+ <div class="container5 mt-5">
+<!-- fixed-img1 -->
+   <div class="fixed-image mt-5"></div>
+ </div>
+                                                   <!-- END OF SECTION 5 -->
+
+<section class="news-section position-relative text-center text-white py-5">
+
+
+  <div class="tran mx-auto mt-3 p-2  text-dark text-center text-shadow rounded-3 shadow-lg bg-primary">
+    <h1>The Popular Tourist Destinations </h1>
+</div>
+<div class="container3 mb-3"> </div>
+  <!-- Cards Container -->
+  <div class="container-md">
+    <div class="row justify-content-center g-4">
+
+      <!-- Card 1 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+        <div class="card2 bg-light h-100 shadow-lg border-0 rounded-4">
+          <img src="images/Alexandria.jpg" class="card-img-top rounded-top-4" height="200">
+          <div class="card-body">
+            <h5 class="card-title text-primary fst-italic"><b>ALEXANDRIA</b></h5>
+            <p class="card-text">Alexandria is an international center for research & culture,It originally the capital of the Ptolemaic Kingdom and was founded in 331 BC.</p>
+            <button class="btn btn-primary w-50 mt-2 text-uppercase">Read More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+        <div class="card2 bg-light h-100 shadow-lg border-0 rounded-4">
+          <img src="images/dahab.jpg" class="card-img-top rounded-top-4" height="200">
+          <div class="card-body">
+            <h5 class="card-title text-primary fst-italic"><b>DAHAB</b></h5>
+            <p class="card-text">Dahab is an Egyptian tourist city in the South Sinai Governorate, located on the Gulf of Aqaba. Dahab is well known for its bohemian style of living.</p>
+            <button class="btn btn-primary w-50 mt-2 text-uppercase">Read More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+        <div class="card2 bg-light h-100 shadow-lg border-0 rounded-4">
+          <img src="images/Saint Katrine.jpg" class="card-img-top rounded-top-4" height="200">
+          <div class="card-body">
+            <h5 class="card-title text-primary fst-italic"><b>SAINT CATHERINE</b></h5>
+            <p class="card-text">It is the most unique and distinguished city in Sinai.It is the highest inhabited place in Sinai, located on a plateau above sea level in the heart of South Sinai.</p>
+            <button class="btn btn-primary w-50 mt-2 text-uppercase">Read More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+        <div class="card2 bg-light h-100 shadow-lg border-0 rounded-4">
+          <img src="images/Aswan.jpg" class="card-img-top rounded-top-4" height="200">
+          <div class="card-body">
+            <h5 class="card-title text-primary fst-italic"><b>ASWAN</b></h5>
+            <p class="card-text">Aswan city is a city located in Southern Egypt.It is known for its warm climate and rare plant islands.It is also famous for its pottery made from Aswan clay.</p>
+            <button class="btn btn-primary w-50 mt-2 text-uppercase">Read More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+        <div class="card2 bg-light h-100 shadow-lg border-0 rounded-4">
+          <img src="images/Sahl-hasheesh.jpg" class="card-img-top rounded-top-4" height="200">
+          <div class="card-body">
+            <h5 class="card-title text-primary fst-italic"><b>SAHL HASHEESH</b></h5>
+            <p class="card-text">Sahl Hasheesh is a bay located on the Red Sea coast of Egypt, near Hurghada, approximately 18 km south of Hurghada International Airport.
+               </p>
+            <button class="btn btn-primary w-50 mt-2 text-uppercase">Read More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+        <div class="card2 bg-light h-100 shadow-lg border-0 rounded-4">
+          <img src="images/Luxor.jpg" class="card-img-top rounded-top-4" height="200">
+          <div class="card-body">
+            <h5 class="card-title text-primary fst-italic"><b>LUXOR</b></h5>
+            <p class="card-text">Luxor is a city in Upper Egypt. Luxor had a population of 284,952 in 2023, with an area of 43.0 km2 and is the capital of the Luxor Governorate.</p>
+            <button class="btn btn-primary w-50 mt-2 text-uppercase">Read More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+        <div class="card2 bg-light h-100 shadow-lg border-0 rounded-4">
+          <img src="images/Hurghada.jpg" class="card-img-top rounded-top-4" height="200">
+          <div class="card-body">
+            <h5 class="card-title text-primary fst-italic"><b>HURGHADA</b></h5>
+            <p class="card-text">Ghardaqah is a coastal city that serves as the capital of the Red Sea Governorate of Egypt. It has grown from a fishing village to resort.</p>
+            <button class="btn btn-primary w-50 mt-2 text-uppercase">Read More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+        <div class="card2 bg-light h-100 shadow-lg border-0 rounded-4">
+          <img src="images/Sharm Elsheikh.jpg" class="card-img-top rounded-top-4" height="200">
+          <div class="card-body">
+            <h5 class="card-title text-primary fst-italic"><b>SHARM EL-SHEIKH</b></h5>
+            <p class="card-text">Sharm El-Sheikh located on the southern tip of the Sinai Peninsula, offers a perfect blend of ancient history and modern luxury.</p>
+            <button class="btn btn-primary w-50 mt-2 text-uppercase">Read More</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+
+  
+</section>
+                                                   <!-- END OF SECTION 6 -->
+  <div class="container3 mb-5 p-5"> </div>
+  <div class="container3 mb-5 p-5"> </div>
+  <div class="container3 mb-5 p-2"> </div>
+  
+ <div class="container5 mt-5">
+<!-- fixed-img2 -->
+   <div class="fixed-image1 mt-5"></div>
+   <div class="container3 mb-5 p-3"> </div>
+  </div> 
+
+                                                    <!-- END OF SECTION 7 -->
+      <div class="container-md">
+        <div class=" translate text-center fst-italic rounded-3 bg-primary text-dark p-3">
+          <h1>..Thank You..</h1>
+        </div>
+    
+        <div class="row justify-content-center mb-5 mt-2">
+          
+          <!-- Card 1 -->
+          <div class="card photo-card bg-primary text-light border-0 col-12 col-sm-6 col-md-4 col-lg-3 m-3">
+            <img src="images/pers1.jpg" class="card-img" alt="...">
+            <div class="card-img-overlay d-flex flex-column justify-content-end overlay-content">
+              <h6 class="fst-italic mt-1">All thanks and appreciation</h6>
+              <p class="card-text mb-auto"><i class="fa-regular fa-clock p-1"></i>22.2025</p>
+              <div class="profile">
+                <img src="images/pers1.jpg" class="rounded-pill mt-3" height="120" width="100" alt="">
+                <h6 class="card-title mt-2">Mr. Mahmoud Farid <br><small>Travel Agency / Tourism Company Manager</small></h6>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Card 2 -->
+          <div class="card photo-card bg-primary text-light border-0 col-12 col-sm-6 col-md-4 col-lg-3 m-3">
+            <img src="images/per2.jpg" class="card-img" alt="...">
+            <div class="card-img-overlay d-flex flex-column justify-content-end overlay-content">
+              <h6 class="fst-italic mt-1">All thanks and appreciation</h6>
+              <p class="card-text mb-auto"><i class="fa-regular fa-clock p-1"></i>22.2025</p>
+              <div class="profile">
+                <img src="images/per2.jpg" class="rounded-pill mt-3" height="120" width="100" alt="">
+                <h6 class="card-title mt-2">Mr. Ahmed Nagy <br><small>Religious Tourism Department Manager</small></h6>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Card 3 -->
+          <div class="card photo-card bg-primary text-light border-0 col-12 col-sm-6 col-md-4 col-lg-3 m-3">
+            <img src="images/person0.jpeg" class="card-img" alt="...">
+            <div class="card-img-overlay d-flex flex-column justify-content-end overlay-content">
+              <h6 class="fst-italic mt-1">All thanks and appreciation</h6>
+              <p class="card-text mb-auto"><i class="fa-regular fa-clock p-1"></i>22.2025</p>
+              <div class="profile">
+                <img src="images/person0.jpeg" class="rounded-pill mt-3" height="120" width="100" alt="">
+                <h6 class="card-title mt-2">Ms. Amal Samy <br><small>Domestic / Outbound Tourism Department Manager</small></h6>
+              </div>
+            </div>
+          </div>
+    
+        </div>
+      </div>
+         
+                                                      <!-- END of SECTION 8-->
+
+<giv class="news-section text-center py-5">
+  <div class="container-md">
+  <div class="translate text-center fst-italic rounded-3 bg-primary text-dark mb-5 p-3">
+    <h1>..Our News..</h1>
+  </div>
+
+  <div class="container10 container-fluid ">
+
+    <!-- ROW 1 -->
+    <div class="row align-items-center mb-5 rounded-5 bg-light shadow">
+      <div class="col-md-6 content-side">
+        <h4 class="text-primary fst-italic"><b>JAZ HOTEL GROUP INTRODUCES JAZ ELITE AURORA IN ZANZIBAR</b></h4>
+        <p><small class="text-dark">Mon, Jan 25th 2024</small></p>
+        <div class="progress mb-3" style="width:10%; height:6px">
+          <div class="progress-bar bg-primary" style="width: 75%"></div>
+        </div>
+        <p class="text-dark">Jaz Hotel Group announces the opening of Jaz Elite Aurora, a luxury resort in the paradise of Michamvi Kae.</p>
+        <a href="#" class="btn btn-primary mt-3">Read More</a>
+      </div>
+      <div class="col-md-6 image-sideR"></div>
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="row align-items-center mb-5 flex-md-row-reverse rounded-5 bg-light shadow">
+      <div class="col-md-6 content-side">
+        <h4 class="text-primary fst-italic"><b>JAZ ALMAZA BLU OPENS IN ALMAZA BAY</b></h4>
+        <p><small class="text-dark">Sat, Mar 20th 2024</small></p>
+        <div class="progress mb-3" style="width:10%; height:6px">
+          <div class="progress-bar bg-primary" style="width: 75%"></div>
+        </div>
+        <p class="text-dark">Located on Egypt’s North Coast, the new resort features 150 elegant rooms with garden and pool views.</p>
+        <a href="#" class="btn btn-primary mt-3">Read More</a>
+      </div>
+      <div class="col-md-6 image-sideL"></div>
+    </div>
+
+    <!-- ROW 3 -->
+    <div class="row align-items-center mb-5 rounded-5 bg-light shadow">
+      <div class="col-md-6 content-side">
+        <h4 class="text-primary fst-italic"><b>RED SEA CRUISE ADVENTURE WITH GRAND ODYSSEY</b></h4>
+        <p><small class="text-dark">Sun, Mar 25th 2024</small></p>
+        <div class="progress mb-3" style="width:10%; height:6px">
+          <div class="progress-bar bg-primary" style="width: 75%"></div>
+        </div>
+        <p class="text-dark">Travel Hub Group and Grand Odyssey Cruises partner to launch an extraordinary seven-night Red Sea journey.</p>
+        <a href="#" class="btn btn-primary mt-3">Read More</a>
+      </div>
+      <div class="col-md-6 image-sideR1"></div>
+    </div>
+
+    <!-- ROW 4 -->
+    <div class="row align-items-center mb-5 flex-md-row-reverse rounded-5 bg-light shadow">
+      <div class="col-md-6 content-side">
+        <h4 class="text-primary fst-italic"><b>ANCIENT GOLD CITY FOUND IN SOUTHEASTERN EGYPT</b></h4>
+        <p><small class="text-dark">Mon, May 25th 2025</small></p>
+        <div class="progress mb-3" style="width:10%; height:6px">
+          <div class="progress-bar bg-primary" style="width: 75%"></div>
+        </div>
+        <p class="text-dark">Egypt’s Ministry of Tourism unveils a 3,000-year-old gold mining camp in Sakari Mountain near Marsa Alam.</p>
+        <a href="#" class="btn btn-primary mt-3">Read More</a>
+      </div>
+      <div class="col-md-6 image-sideL1"></div>
+    </div>
+
+    <!-- ROW 5 -->
+    <div class="row align-items-center mb-5 rounded-5 bg-light shadow">
+      <div class="col-md-6 content-side">
+        <h4 class="text-primary fst-italic"><b>GIZA PALACE CAIRO: A NEW ERA OF LUXURY</b></h4>
+        <p><small class="text-dark">Wed, Aug 25th 2025</small></p>
+        <div class="progress mb-3" style="width:10%; height:6px">
+          <div class="progress-bar bg-primary" style="width: 75%"></div>
+        </div>
+        <p class="text-dark">Travel Hub Group proudly unveils Giza Palace Cairo, a symbol of Egyptian hospitality and architectural beauty.</p>
+        <a href="#" class="btn btn-primary mt-3">Read More</a>
+      </div>
+      <div class="col-md-6 image-sideR2"></div>
+    </div>
+  </div>
+  </div>
+</div>
+
+
+                                                          <!-- END OF SECTION9 -->
+
+                                                          
+<section class="py-5 text-center">
+  <div class="container" style="max-width: 80%;">
+
+
+    <div class="container-fluid ">
+  <div class="row">
+    
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-5 mt-5">
+   <div class="p-4">
+       <div class="card3 text-center shadow bg-white rounded-3">
+        <div class="card-body">
+          <h5 class="card-title"><b>subscribe new</b></h5>
+          <p class="mt-3 mb-3">
+            <a href="#">
+              <img src="images/WhatsApp Image5.png" width="50%" alt="">
+            </a>
+          </p>
+          <a href="#" class="card-link fs-4 text-primary">go to link</a>
+        </div>
+      </div>
+   </div>
+    </div>
+
+
+
+    
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-5 mt-5">
+   <div class="p-4">
+       <div class="card3 text-center shadow bg-white rounded-3 h-100">
+        <div class="card-body">
+          <h5 class="card-title"><b>subscribe new</b></h5>
+          <p class="mt-3 mb-3">
+            <a href="#">
+              <img src="images/WhatsApp Image2.jpg" width="50%" alt="">
+            </a>
+          </p>
+          <a href="#" class="card-link fs-4 text-primary">go to link</a>
+        </div>
+      </div>
+   </div>
+    </div>
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-5 mt-5">
+   <div class="p-4">
+       <div class="card3 text-center shadow bg-white rounded-3 h-100">
+        <div class="card-body">
+          <h5 class="card-title"><b>subscribe new</b></h5>
+          <p class="mt-3 mb-3">
+            <a href="#">
+              <img src="images/WhatsApp Image3.jpg" width="50%" alt="">
+            </a>
+          </p>
+          <a href="#" class="card-link fs-4 text-primary">go to link</a>
+        </div>
+      </div>
+   </div>
+    </div>
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-5 mt-5">
+   <div class="p-4">
+       <div class="card3 text-center shadow bg-white rounded-3 h-100">
+        <div class="card-body">
+          <h5 class="card-title"><b>subscribe new</b></h5>
+          <p class="mt-3 mb-3">
+            <a href="#">
+              <img src="images/WhatsApp Image4.jpg" width="50%" alt="">
+            </a>
+          </p>
+          <a href="#" class="card-link fs-4 text-primary">go to link</a>
+        </div>
+      </div>
+   </div>
+    </div>
+
+  </div>
+</div>
+  </div>
+</section>
+                                                          <!-- END OF SECTION10 -->
+<!-- footer -->
+<footer class="bg-dark text-center text-white w-100">
+
+  <div class="container-fluid py-4">
+    <div class="row footer-section">
+      <div class="col-12 col-md-4 my-4 mt-5">
+        <img src="images/bbbb.png" alt="Logo" width="170" height="45" class="mb-4 footer-logo mx-auto d-block">
+        <p class="footer-text fs-4 text-primary">Good Company</p>
+        <hr class="border-light">
+        <p>Tel: 000-000-000</p>
+        <p>Address: EGYPT</p>
+        <p>Fax: 000-000-000</p>
+      </div>
+
+      <div class="col-12 col-md-4 my-4 mt-5">
+        <img src="images/bbbb.png" alt="Logo" width="170" height="45" class="mb-4 footer-logo mx-auto d-block">
+        <p class="footer-text fs-4 text-primary">Important Links</p>
+        <hr class="border-light">
+        <a href="#" class="d-block text-white text-decoration-none mb-1">Visit Us</a>
+        <a href="#" class="d-block text-white text-decoration-none mb-1">Take A Look</a>
+        <a href="#" class="d-block text-white text-decoration-none">Your Health is More Important</a>
+      </div>
+
+      <div class="col-12 col-md-4 my-4 mt-5">
+        <img src="images/bbbb.png" alt="Logo" width="170" height="45" class="mb-4 footer-logo mx-auto d-block">
+        <p class="footer-text fs-4 text-primary">Vision</p>
+        <hr class="border-light">
+        <p>Services For All</p>
+        <p>Provide Best Services</p>
+        <p>You Will Be Better Than Before</p>
+      </div>
+    </div>
+
+    <hr class="border-secondary">
+    <div class="row">
+      <div class="col-12 social-icons mb-3">
+        <a href="#" class="fab fa-facebook-f text-primary mx-2"></a>
+        <a href="#" class="fab fa-twitter text-primary mx-2"></a>
+        <a href="#" class="fab fa-instagram text-primary mx-2"></a>
+        <a href="#" class="fab fa-whatsapp text-primary mx-2"></a>
+      </div>
+
+      <div class="col-12">
+        <p class="text-capitalize small mb-0">
+          <i class="fa-regular fa-copyright"></i>
+          2025 FoodExpress. All rights reserved. Designed by <span class="text-primary">Fatma Salah</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+</footer>
+<!-- footer end -->
+
+    
+
+
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/script.js"></script>
+    <!-- <script src="js/all.min.js"></script> -->
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    function copyText(modalId, msgId) {
+      let text = "This is copied text"; // Replace with textarea value if needed
+      navigator.clipboard.writeText(text).then(() => {
+        let modal = new bootstrap.Modal(document.getElementById(modalId));
+        modal.show();
+        document.getElementById(modalId).addEventListener('hidden.bs.modal', function () {
+          document.getElementById(msgId).style.display = 'block';
+        });
+      });
+    }
+  </script>
+
+</body>
+</html>
